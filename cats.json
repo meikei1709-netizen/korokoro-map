@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-10-09",
+ "updated": "2026-11-07",
  "source": "https://yell-world.jp/gotouchi-korokoronyanko/",
  "cats": [
   {
@@ -862,6 +862,16 @@
    "lng": 124.16,
    "approx": false,
    "added": null
+  },
+  {
+   "id": "べにいもたるとにゃん",
+   "name": "べにいもたるとにゃん",
+   "area": "沖縄",
+   "region": "九州・沖縄",
+   "lat": 26.21,
+   "lng": 127.68,
+   "approx": false,
+   "added": "2026-11-07"
   },
   {
    "id": "おきなわしーさーにゃん あか",
