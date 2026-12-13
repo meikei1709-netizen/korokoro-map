@@ -1,103 +1,42 @@
 {
  "version": 1,
  "updated": "2026-12-13",
- "source": "https://www.gotouchi-nyanko-map.jp/ に集まったXの投稿",
+ "source": "https://www.gotouchi-nyanko-map.jp/ に集まったXの投稿（毎日自動更新）",
  "items": {
-  "かににゃん": [
-   {
-    "place": "新千歳空港 3階「キャラスポ」",
-    "date": "2026-03-16",
-    "note": "北海道の4種がそろっていたとの投稿",
-    "url": "https://x.com/kiki_asahi/status/2033380319349637471"
-   },
-   {
-    "place": "羽田空港 第2ターミナル",
-    "date": "2026-07-24",
-    "note": "北海道のミニサイズ4種",
-    "url": "https://x.com/Uk0615/status/2080568325843665206"
-   }
-  ],
-  "めろんにゃん": [
-   {
-    "place": "新千歳空港 3階「キャラスポ」",
-    "date": "2026-03-16",
-    "note": "北海道の4種がそろっていたとの投稿",
-    "url": "https://x.com/kiki_asahi/status/2033380319349637471"
-   },
-   {
-    "place": "羽田空港 第2ターミナル",
-    "date": "2026-07-24",
-    "note": "北海道のミニサイズ4種",
-    "url": "https://x.com/Uk0615/status/2080568325843665206"
-   }
-  ],
-  "とうきびにゃん": [
-   {
-    "place": "新千歳空港 3階「キャラスポ」",
-    "date": "2026-03-16",
-    "note": "北海道の4種がそろっていたとの投稿",
-    "url": "https://x.com/kiki_asahi/status/2033380319349637471"
-   },
-   {
-    "place": "羽田空港 第2ターミナル",
-    "date": "2026-07-24",
-    "note": "北海道のミニサイズ4種",
-    "url": "https://x.com/Uk0615/status/2080568325843665206"
-   }
-  ],
-  "しゃけにゃん": [
-   {
-    "place": "新千歳空港 3階「キャラスポ」",
-    "date": "2026-03-16",
-    "note": "同じ空港のANA FESTAには無かったとの投稿",
-    "url": "https://x.com/kiki_asahi/status/2033380319349637471"
-   },
-   {
-    "place": "羽田空港 第2ターミナル",
-    "date": "2026-07-24",
-    "note": "北海道のミニサイズ4種",
-    "url": "https://x.com/Uk0615/status/2080568325843665206"
-   }
-  ],
   "りんごにゃん": [
    {
-    "place": "陸奥物産店（松島）",
-    "date": "2025-09-07",
-    "url": "https://x.com/_yuuun_k/status/1964569160324960704"
-   },
-   {
-    "place": "紫波SA（上り）",
-    "date": "2025-08-22",
-    "url": "https://x.com/sen_kami15ki/status/1958782331986354297"
-   }
-  ],
-  "わんこそばにゃん": [
-   {
-    "place": "前沢SA（上り）",
-    "date": "2025-08-22",
-    "url": "https://x.com/sen_kami15ki/status/1958782331986354297"
-   },
-   {
-    "place": "陸奥物産店（松島）",
-    "date": "2025-09-07",
-    "url": "https://x.com/_yuuun_k/status/1964569160324960704"
+    "place": "道の駅 甲斐大和",
+    "date": "2026-09-20",
+    "url": "https://x.com/shion0264/status/2101505316525691059"
    }
   ],
   "伊達政宗にゃん": [
    {
-    "place": "長者原SA（上り）",
+    "place": "長者原 サービスエリア (上り)・前沢 サービスエリア (上り)・秋田空港・山形空港",
     "date": "2026-09-13",
     "url": "https://x.com/cb400sf_ym/status/2099026476385604058"
    },
    {
-    "place": "陸奥物産店（松島）",
+    "place": "陸奥物産店",
     "date": "2026-05-06",
     "url": "https://x.com/Uk0615/status/2051863423768801361"
    }
   ],
+  "ずんだもちにゃん": [
+   {
+    "place": "青葉城下 銘店館",
+    "date": "2026-10-31",
+    "url": "https://x.com/fried_oysters/status/2116545645846929533"
+   },
+   {
+    "place": "仙台駅",
+    "date": "2026-04-29",
+    "url": "https://x.com/fried_oysters/status/2049434212336628138"
+   }
+  ],
   "あきたいぬにゃん": [
    {
-    "place": "秋田空港・前沢SA（上り）",
+    "place": "長者原 サービスエリア (上り)・前沢 サービスエリア (上り)・秋田空港・山形空港",
     "date": "2026-09-13",
     "note": "東北の目撃まとめ投稿より",
     "url": "https://x.com/cb400sf_ym/status/2099026476385604058"
@@ -105,49 +44,266 @@
   ],
   "さくらんぼにゃん": [
    {
-    "place": "山形空港・蔵王物産館",
+    "place": "長者原 サービスエリア (上り)・前沢 サービスエリア (上り)・秋田空港・山形空港",
     "date": "2026-09-13",
     "note": "東北の目撃まとめ投稿より",
     "url": "https://x.com/cb400sf_ym/status/2099026476385604058"
    }
   ],
+  "ふくしまももにゃん": [
+   {
+    "place": "蓮田 サービスエリア (上り)",
+    "date": "2026-09-06",
+    "url": "https://x.com/Ca_L_Walk/status/2096608633354326410"
+   },
+   {
+    "place": "御宿 東鳳",
+    "date": "2026-08-21",
+    "url": "https://x.com/_CLOVER_LOVE_/status/2090704225705865515"
+   }
+  ],
+  "あかべこにゃん": [
+   {
+    "place": "佐野 サービスエリア",
+    "date": "2026-09-17",
+    "url": "https://x.com/shinji125/status/2100571200456147135"
+   },
+   {
+    "place": "蓮田 サービスエリア (上り)",
+    "date": "2026-09-06",
+    "url": "https://x.com/Ca_L_Walk/status/2096608633354326410"
+   },
+   {
+    "place": "御宿 東鳳",
+    "date": "2026-08-21",
+    "url": "https://x.com/_CLOVER_LOVE_/status/2090704225705865515"
+   }
+  ],
+  "さんりくかきにゃん": [
+   {
+    "place": "仙台駅",
+    "date": "2026-11-14",
+    "url": "https://x.com/kantaknonta/status/2121600655756570704"
+   }
+  ],
+  "みとにゃん": [
+   {
+    "place": "蓮田 サービスエリア (上り)",
+    "date": "2026-09-06",
+    "url": "https://x.com/Ca_L_Walk/status/2096608633354326410"
+   },
+   {
+    "place": "大洗まいわい市場・アクアワールド茨城県大洗水族館",
+    "date": "2026-04-25",
+    "url": "https://x.com/fried_oysters/status/2048029846778061086"
+   },
+   {
+    "place": "国営ひたち海浜公園",
+    "date": "2026-04-18",
+    "url": "https://x.com/_CLOVER_LOVE_/status/2045425751684767847"
+   }
+  ],
+  "こきあにゃん": [
+   {
+    "place": "大洗まいわい市場・アクアワールド茨城県大洗水族館",
+    "date": "2026-04-25",
+    "url": "https://x.com/fried_oysters/status/2048029846778061086"
+   },
+   {
+    "place": "国営ひたち海浜公園",
+    "date": "2026-04-18",
+    "url": "https://x.com/_CLOVER_LOVE_/status/2045425751684767847"
+   }
+  ],
+  "ねもふぃらにゃん": [
+   {
+    "place": "ヨコハマ メモリーズ",
+    "date": "2026-11-03",
+    "url": "https://x.com/kiki_asahi/status/2117632787583058059"
+   },
+   {
+    "place": "蓮田 サービスエリア (上り)",
+    "date": "2026-09-06",
+    "url": "https://x.com/Ca_L_Walk/status/2096608633354326410"
+   },
+   {
+    "place": "国営ひたち海浜公園",
+    "date": "2026-04-18",
+    "url": "https://x.com/_CLOVER_LOVE_/status/2045425751684767847"
+   }
+  ],
   "ふじのはなにゃん": [
    {
-    "place": "あしかがフラワーパーク 正面ゲート近くの売店",
+    "place": "あしかがフラワーパーク",
     "date": "2026-04-19",
     "url": "https://x.com/47norailway/status/2045716053960110177"
    }
   ],
+  "あくあわーるどにゃん": [
+   {
+    "place": "アクアワールド茨城県大洗水族館",
+    "date": "2026-06-13",
+    "url": "https://x.com/47norailway/status/2065642980900569191"
+   },
+   {
+    "place": "大洗まいわい市場・アクアワールド茨城県大洗水族館",
+    "date": "2026-04-25",
+    "url": "https://x.com/fried_oysters/status/2048029846778061086"
+   }
+  ],
+  "ぎょうざにゃん": [
+   {
+    "place": "道の駅 甲斐大和",
+    "date": "2026-08-23",
+    "url": "https://x.com/fried_oysters/status/2091528525962768541"
+   },
+   {
+    "place": "東京スカイツリー",
+    "date": "2026-06-20",
+    "url": "https://x.com/fried_oysters/status/2068316598797316453"
+   }
+  ],
+  "いちごにゃん": [
+   {
+    "place": "鬼怒川ロイヤルホテル",
+    "date": "2026-10-31",
+    "url": "https://x.com/TAAR189073/status/2116677351253872958"
+   },
+   {
+    "place": "蓮田 サービスエリア (上り)",
+    "date": "2026-09-06",
+    "url": "https://x.com/Ca_L_Walk/status/2096608633354326410"
+   },
+   {
+    "place": "道の駅 甲斐大和",
+    "date": "2026-08-23",
+    "url": "https://x.com/fried_oysters/status/2091528525962768541"
+   }
+  ],
+  "なすにゃん": [
+   {
+    "place": "蓮田 サービスエリア (上り)",
+    "date": "2026-09-06",
+    "url": "https://x.com/Ca_L_Walk/status/2096608633354326410"
+   },
+   {
+    "place": "那須ガーデンアウトレット",
+    "date": "2026-03-28",
+    "url": "https://x.com/47norailway/status/2037740529648353314"
+   }
+  ],
   "ひこうきにゃん": [
    {
-    "place": "ヨコハマ メモリーズ（横浜ランドマークタワー）",
+    "place": "ヨコハマ メモリーズ",
     "date": "2026-11-23",
     "url": "https://x.com/Uk0615/status/2124749553039798393"
    },
    {
-    "place": "佐野SA",
+    "place": "佐野 サービスエリア",
     "date": "2026-10-16",
     "url": "https://x.com/Rio374824554332/status/2110941414335156534"
+   },
+   {
+    "place": "羽田空港 第2旅客ターミナル",
+    "date": "2026-09-09",
+    "url": "https://x.com/shinji125/status/2097584047077630239"
+   }
+  ],
+  "東京タワーにゃん": [
+   {
+    "place": "佐野 サービスエリア",
+    "date": "2026-09-17",
+    "url": "https://x.com/shinji125/status/2100571200456147135"
+   },
+   {
+    "place": "東京タワー",
+    "date": "2026-09-15",
+    "url": "https://x.com/mezasalt/status/2099865375995498744"
+   },
+   {
+    "place": "東京スカイツリー",
+    "date": "2026-06-20",
+    "url": "https://x.com/fried_oysters/status/2068316598797316453"
+   }
+  ],
+  "東京スカイツリーにゃん": [
+   {
+    "place": "東京スカイツリー",
+    "date": "2026-06-20",
+    "url": "https://x.com/fried_oysters/status/2068316598797316453"
+   }
+  ],
+  "あじさいにゃん": [
+   {
+    "place": "ヨコハマ メモリーズ",
+    "date": "2026-11-23",
+    "url": "https://x.com/Uk0615/status/2124749553039798393"
+   },
+   {
+    "place": "東京スカイツリー",
+    "date": "2026-06-20",
+    "url": "https://x.com/fried_oysters/status/2068316598797316453"
    }
   ],
   "江ノ電にゃん": [
    {
-    "place": "ヨコハマ メモリーズ（横浜ランドマークタワー）",
+    "place": "ヨコハマ メモリーズ",
     "date": "2026-11-23",
     "url": "https://x.com/Uk0615/status/2124749553039798393"
    }
   ],
   "おこめにゃん": [
    {
-    "place": "赤城高原SA（下り）",
-    "date": "2026-07-14",
-    "url": "https://x.com/koro2nyanco/status/2077157225077043594"
-   },
-   {
-    "place": "越後湯沢駅「がんぎどおり」・赤城高原SA（上り）",
+    "place": "越後湯沢駅・赤城高原 サービスエリア (上り)",
     "date": "2026-06-20",
     "note": "SAでは奥まった場所にあるとのこと",
     "url": "https://x.com/_CLOVER_LOVE_/status/2068289919081136445"
+   }
+  ],
+  "ときにゃん": [
+   {
+    "place": "道の駅あらい",
+    "date": "2026-11-10",
+    "url": "https://x.com/_CLOVER_LOVE_/status/2119975069967606038"
+   },
+   {
+    "place": "道の駅 阿賀の里",
+    "date": "2025-12-29",
+    "url": "https://x.com/kiki_asahi/status/2005676816082915838"
+   }
+  ],
+  "かきのたねにゃん": [
+   {
+    "place": "道の駅あらい",
+    "date": "2026-11-10",
+    "url": "https://x.com/_CLOVER_LOVE_/status/2119975069967606038"
+   },
+   {
+    "place": "寄ってかんかね",
+    "date": "2026-11-10",
+    "url": "https://x.com/_CLOVER_LOVE_/status/2120161371254087840"
+   },
+   {
+    "place": "新潟空港・新潟駅・燕三条駅・越後湯沢駅",
+    "date": "2026-03-10",
+    "url": "https://x.com/mKuCOHbZJZODx5g/status/2031271743206338627"
+   }
+  ],
+  "ささだんごにゃん": [
+   {
+    "place": "妙高 サービスエリア (下り)",
+    "date": "2026-11-10",
+    "url": "https://x.com/_CLOVER_LOVE_/status/2119967885049389539"
+   },
+   {
+    "place": "道の駅あらい",
+    "date": "2026-11-10",
+    "url": "https://x.com/_CLOVER_LOVE_/status/2119975069967606038"
+   },
+   {
+    "place": "燕三条駅",
+    "date": "2026-07-23",
+    "url": "https://x.com/air_hertz/status/2080226244076216394"
    }
   ],
   "ぴーちにゃん": [
@@ -157,17 +313,26 @@
     "url": "https://x.com/fried_oysters/status/2091528525962768541"
    },
    {
-    "place": "談合坂SA（上り）",
+    "place": "談合坂 サービスエリア (上り)",
     "date": "2026-08-23",
     "url": "https://x.com/fried_oysters/status/2091540105257197681"
+   },
+   {
+    "place": "里の駅いちのみや",
+    "date": "2026-08-23",
+    "url": "https://x.com/fried_oysters/status/2091538790057914815"
    }
   ],
   "しんしゅうりんごにゃん": [
    {
     "place": "道の駅 甲斐大和",
-    "date": "2026-09-20",
-    "note": "残り2匹だったとの投稿",
-    "url": "https://x.com/shion0264/status/2101505316525691059"
+    "date": "2026-09-09",
+    "url": "https://x.com/_CLOVER_LOVE_/status/2097687801173295586"
+   },
+   {
+    "place": "里の駅いちのみや",
+    "date": "2026-09-06",
+    "url": "https://x.com/Rio374824554332/status/2096409778767716390"
    }
   ],
   "しゃいんますかっとにゃん": [
@@ -178,34 +343,67 @@
     "url": "https://x.com/fried_oysters/status/2091528525962768541"
    },
    {
-    "place": "駒ヶ岳SA（上り）",
-    "date": "2026-07-25",
-    "note": "少しだけあったとの投稿",
-    "url": "https://x.com/extended_nua/status/2080976829041828080"
+    "place": "談合坂 サービスエリア (上り)",
+    "date": "2026-08-23",
+    "url": "https://x.com/fried_oysters/status/2091540105257197681"
+   },
+   {
+    "place": "里の駅いちのみや",
+    "date": "2026-08-23",
+    "url": "https://x.com/fried_oysters/status/2091538790057914815"
+   }
+  ],
+  "おこじょにゃん": [
+   {
+    "place": "妙高 サービスエリア (下り)",
+    "date": "2026-11-10",
+    "url": "https://x.com/_CLOVER_LOVE_/status/2119967885049389539"
+   },
+   {
+    "place": "横川 サービスエリア (下り)",
+    "date": "2026-11-09",
+    "url": "https://x.com/_CLOVER_LOVE_/status/2119918673012068480"
+   },
+   {
+    "place": "ホテルグリーンプラザ軽井沢",
+    "date": "2026-09-16",
+    "url": "https://x.com/shion0264/status/2100160156114055494"
    }
   ],
   "さるぼぼにゃん": [
    {
-    "place": "名古屋駅 エスカ地下街「なごみゃ」",
-    "date": "2026-10-09",
+    "place": "なごみゃエスカ店",
+    "date": "2026-10-31",
     "url": "https://x.com/fried_oysters/status/2116542963811823950"
    },
    {
-    "place": "恵那峡SA（上り）・川島PA（オアシスパーク）",
+    "place": "恵那峡 サービスエリア (上り)・オアシスパーク",
     "date": "2026-07-22",
     "url": "https://x.com/sen_kami15ki/status/2079836189151166558"
+   },
+   {
+    "place": "美濃加茂 サービスエリア",
+    "date": "2026-05-27",
+    "url": "https://x.com/_CLOVER_LOVE_/status/2059468357636903194"
    }
   ],
   "しずおかいちごにゃん": [
    {
-    "place": "羽田空港 第2ターミナル B1「ANA FESTA」",
+    "place": "羽田空港 第2旅客ターミナル",
     "date": "2026-05-07",
     "url": "https://x.com/47norailway/status/2052279829719134592"
+   }
+  ],
+  "しずおかみかんにゃん": [
+   {
+    "place": "道の駅 伊豆ゲートウェイ函南",
+    "date": "2026-09-09",
+    "url": "https://x.com/_CLOVER_LOVE_/status/2097687208308380157"
    },
    {
-    "place": "熱海駅",
-    "date": "2025-11-03",
-    "url": "https://x.com/kiki_asahi/status/1985244381994254466"
+    "place": "羽田空港 第2旅客ターミナル",
+    "date": "2026-05-07",
+    "url": "https://x.com/47norailway/status/2052279829719134592"
    }
   ],
   "さかさふじにゃん": [
@@ -218,55 +416,107 @@
     "place": "道の駅 甲斐大和",
     "date": "2026-08-23",
     "url": "https://x.com/fried_oysters/status/2091528525962768541"
+   },
+   {
+    "place": "談合坂 サービスエリア (上り)",
+    "date": "2026-08-23",
+    "url": "https://x.com/fried_oysters/status/2091540105257197681"
+   }
+  ],
+  "おぐらとーすとにゃん": [
+   {
+    "place": "なごみゃエスカ店",
+    "date": "2026-10-31",
+    "url": "https://x.com/fried_oysters/status/2116542963811823950"
+   }
+  ],
+  "しゃちほこにゃん": [
+   {
+    "place": "あつた小町",
+    "date": "2026-10-31",
+    "url": "https://x.com/fried_oysters/status/2116544278466011252"
+   },
+   {
+    "place": "なごみゃエスカ店",
+    "date": "2026-10-31",
+    "url": "https://x.com/fried_oysters/status/2116542963811823950"
+   },
+   {
+    "place": "名古屋城 内苑売店",
+    "date": "2026-10-31",
+    "url": "https://x.com/fried_oysters/status/2116545002809725015"
    }
   ],
   "いせえびにゃん": [
    {
-    "place": "名古屋駅 エスカ地下街「なごみゃ」",
-    "date": "2026-10-09",
+    "place": "なごみゃエスカ店",
+    "date": "2026-10-31",
     "url": "https://x.com/fried_oysters/status/2116542963811823950"
    },
    {
-    "place": "恵那峡SA（上り）",
+    "place": "恵那峡 サービスエリア (上り)",
     "date": "2026-07-25",
     "url": "https://x.com/extended_nua/status/2080976472643346469"
+   },
+   {
+    "place": "岡崎 サービスエリア",
+    "date": "2026-05-27",
+    "url": "https://x.com/_CLOVER_LOVE_/status/2059470084364779566"
    }
   ],
-  "びわこにゃん": [
+  "ぱーるにゃん": [
    {
-    "place": "いちびり庵 難波店",
-    "date": "2025-09-15",
-    "note": "古い情報です",
-    "url": "https://x.com/kiki_asahi/status/1967494866814030032"
+    "place": "なごみゃエスカ店",
+    "date": "2026-10-31",
+    "url": "https://x.com/fried_oysters/status/2116542963811823950"
+   },
+   {
+    "place": "安濃 サービスエリア (上り)",
+    "date": "2026-05-09",
+    "url": "https://x.com/kiki_asahi/status/2053115806737891768"
+   }
+  ],
+  "やつはしにゃん": [
+   {
+    "place": "東京タワー",
+    "date": "2026-09-15",
+    "url": "https://x.com/mezasalt/status/2099865375995498744"
    }
   ],
   "通天閣にゃん": [
+   {
+    "place": "通天閣",
+    "date": "2026-10-25",
+    "url": "https://x.com/extended_nua/status/2114222616391364871"
+   },
    {
     "place": "新大阪駅",
     "date": "2026-08-12",
     "url": "https://x.com/Ryosuzusuzu/status/2087677311584006220"
    },
    {
-    "place": "三木SA（下り）",
+    "place": "三木 サービスエリア (下り)",
     "date": "2026-07-20",
     "url": "https://x.com/extended_nua/status/2079332479018914111"
    }
   ],
+  "みっくすじゅーすにゃん": [
+   {
+    "place": "新大阪駅・通天閣",
+    "date": "2026-04-05",
+    "url": "https://x.com/mKuCOHbZJZODx5g/status/2040654313874473399"
+   }
+  ],
   "すいへいにゃん": [
    {
-    "place": "羽田空港 第2ターミナル B1「ANA FESTA」",
+    "place": "羽田空港 第2旅客ターミナル",
     "date": "2026-05-07",
     "url": "https://x.com/47norailway/status/2052279829719134592"
-   },
-   {
-    "place": "いちびり庵 難波店",
-    "date": "2025-09-15",
-    "url": "https://x.com/kiki_asahi/status/1967494866814030032"
    }
   ],
   "こうべぎゅうにゃん": [
    {
-    "place": "いちびり庵 えびすばし本店",
+    "place": "いちびり庵 (えびすばし本店)",
     "date": "2026-07-11",
     "url": "https://x.com/47norailway/status/2075837399243075838"
    },
@@ -283,7 +533,7 @@
     "url": "https://x.com/kiki_asahi/status/2117625635921424836"
    },
    {
-    "place": "下松SA（下り）",
+    "place": "下松 サービスエリア (下り)",
     "date": "2026-07-26",
     "url": "https://x.com/ciph_tt/status/2081220107188273540"
    }
@@ -295,39 +545,131 @@
     "url": "https://x.com/kiki_asahi/status/2117625635921424836"
    },
    {
-    "place": "下松SA（下り）",
+    "place": "下松 サービスエリア (下り)",
     "date": "2026-07-26",
     "url": "https://x.com/ciph_tt/status/2081220107188273540"
    }
   ],
+  "もみじまんじゅうにゃん": [
+   {
+    "place": "広島空港",
+    "date": "2026-11-03",
+    "url": "https://x.com/kiki_asahi/status/2117625635921424836"
+   },
+   {
+    "place": "広島駅",
+    "date": "2026-05-21",
+    "url": "https://x.com/47norailway/status/2057316092008386863"
+   }
+  ],
+  "せとうちれもんにゃん": [
+   {
+    "place": "広島空港",
+    "date": "2026-11-03",
+    "url": "https://x.com/kiki_asahi/status/2117625635921424836"
+   },
+   {
+    "place": "広島駅",
+    "date": "2026-05-21",
+    "url": "https://x.com/47norailway/status/2057316092008386863"
+   },
+   {
+    "place": "羽田空港 第2旅客ターミナル",
+    "date": "2026-05-07",
+    "url": "https://x.com/47norailway/status/2052279829719134592"
+   }
+  ],
+  "ふくにゃん": [
+   {
+    "place": "山口宇部空港",
+    "date": "2026-05-08",
+    "url": "https://x.com/_yuuun_k/status/2052765865075192021"
+   },
+   {
+    "place": "新下関駅・下関駅",
+    "date": "2026-05-08",
+    "url": "https://x.com/47norailway/status/2052891359053586812"
+   },
+   {
+    "place": "福岡空港",
+    "date": "2026-05-08",
+    "url": "https://x.com/47norailway/status/2052897358170796253"
+   }
+  ],
   "ゆずにゃん": [
    {
-    "place": "南国SA（下り）",
+    "place": "南国 サービスエリア (下り)",
     "date": "2026-08-17",
     "url": "https://x.com/Uk0615/status/2089297657760285097"
    }
   ],
   "うどんにゃん": [
    {
-    "place": "南国SA（下り）",
+    "place": "南国 サービスエリア (下り)",
     "date": "2026-08-17",
     "url": "https://x.com/Uk0615/status/2089297657760285097"
    }
   ],
   "だざいふうめにゃん": [
    {
-    "place": "金立SA（下り）",
+    "place": "保賀屋｜アミュプラザ小倉店",
+    "date": "2026-10-01",
+    "note": "入荷はあるらしいとの投稿",
+    "url": "https://x.com/_yuuun_k/status/2105569694581412150"
+   },
+   {
+    "place": "金立 サービスエリア (下り)",
     "date": "2026-08-16",
     "url": "https://x.com/soumenmegu/status/2088991768209748343"
    },
    {
-    "place": "保賀屋 アミュプラザ小倉店",
-    "date": "2026-10-01",
-    "note": "入荷はあるらしいとの投稿",
-    "url": "https://x.com/_yuuun_k/status/2105569694581412150"
+    "place": "福岡空港",
+    "date": "2026-08-13",
+    "url": "https://x.com/kiki_asahi/status/2087909362509725704"
    }
   ],
-  "させぼにゃん": [
+  "らーめんにゃん": [
+   {
+    "place": "保賀屋｜アミュプラザ小倉店",
+    "date": "2026-10-01",
+    "url": "https://x.com/_yuuun_k/status/2105569694581412150"
+   },
+   {
+    "place": "羽田空港 第2旅客ターミナル",
+    "date": "2026-04-29",
+    "url": "https://x.com/Uk0615/status/2049425927365628205"
+   },
+   {
+    "place": "グラバー坂",
+    "date": "2026-03-22",
+    "url": "https://x.com/fried_oysters/status/2035526473726263390"
+   }
+  ],
+  "あまおうにゃん": [
+   {
+    "place": "福岡空港",
+    "date": "2026-06-08",
+    "url": "https://x.com/kiki_asahi/status/2063890451837632955"
+   },
+   {
+    "place": "羽田空港 第2旅客ターミナル",
+    "date": "2026-04-29",
+    "url": "https://x.com/Uk0615/status/2049425927365628205"
+   },
+   {
+    "place": "長崎街道かもめ市場",
+    "date": "2026-03-22",
+    "url": "https://x.com/fried_oysters/status/2035526508144713952"
+   }
+  ],
+  "ばななうりにゃん": [
+   {
+    "place": "東京タワー",
+    "date": "2026-09-15",
+    "url": "https://x.com/mezasalt/status/2099865375995498744"
+   }
+  ],
+  "むつごろうにゃん": [
    {
     "place": "福岡空港",
     "date": "2026-05-08",
@@ -336,13 +678,160 @@
    {
     "place": "長崎街道かもめ市場",
     "date": "2026-03-22",
+    "url": "https://x.com/fried_oysters/status/2035526508144713952"
+   },
+   {
+    "place": "グラバー坂",
+    "date": "2026-03-22",
+    "url": "https://x.com/fried_oysters/status/2035526473726263390"
+   }
+  ],
+  "ちゃんぽんにゃん": [
+   {
+    "place": "福岡空港",
+    "date": "2026-05-08",
+    "url": "https://x.com/47norailway/status/2052897358170796253"
+   },
+   {
+    "place": "金立 サービスエリア (上り)",
+    "date": "2026-03-07",
+    "url": "https://x.com/sen_kami15ki/status/2030270053648933322"
+   }
+  ],
+  "かすてらにゃん": [
+   {
+    "place": "福岡空港",
+    "date": "2026-05-08",
+    "url": "https://x.com/47norailway/status/2052897358170796253"
+   },
+   {
+    "place": "羽田空港 第2旅客ターミナル",
+    "date": "2026-04-29",
+    "url": "https://x.com/Uk0615/status/2049425927365628205"
+   },
+   {
+    "place": "長崎街道かもめ市場",
+    "date": "2026-03-22",
+    "url": "https://x.com/fried_oysters/status/2035526508144713952"
+   }
+  ],
+  "させぼにゃん": [
+   {
+    "place": "長崎街道かもめ市場",
+    "date": "2026-03-22",
     "note": "小さいサイズ（ぷち）",
     "url": "https://x.com/fried_oysters/status/2035526508144713952"
+   },
+   {
+    "place": "金立 サービスエリア (上り)",
+    "date": "2026-03-07",
+    "url": "https://x.com/sen_kami15ki/status/2030270053648933322"
+   }
+  ],
+  "でこぽんにゃん": [
+   {
+    "place": "東京タワー",
+    "date": "2026-09-15",
+    "url": "https://x.com/mezasalt/status/2099865375995498744"
+   },
+   {
+    "place": "羽田空港 第2旅客ターミナル",
+    "date": "2026-05-07",
+    "url": "https://x.com/47norailway/status/2052279829719134592"
+   }
+  ],
+  "あかおににゃん": [
+   {
+    "place": "道の駅あらい",
+    "date": "2026-11-10",
+    "url": "https://x.com/_CLOVER_LOVE_/status/2119975069967606038"
+   },
+   {
+    "place": "道の駅 新潟ふるさと村",
+    "date": "2026-11-08",
+    "url": "https://x.com/air_hertz/status/2119260154399236237"
+   }
+  ],
+  "あおおににゃん": [
+   {
+    "place": "道の駅あらい",
+    "date": "2026-11-10",
+    "url": "https://x.com/_CLOVER_LOVE_/status/2119975069967606038"
+   },
+   {
+    "place": "道の駅 新潟ふるさと村",
+    "date": "2026-11-08",
+    "url": "https://x.com/air_hertz/status/2119260154399236237"
+   },
+   {
+    "place": "福岡空港",
+    "date": "2026-05-08",
+    "url": "https://x.com/47norailway/status/2052897358170796253"
+   }
+  ],
+  "ひゅうがなつにゃん": [
+   {
+    "place": "宮崎空港",
+    "date": "2025-11-28",
+    "url": "https://x.com/Uk0615/status/1994412202816852359"
+   }
+  ],
+  "まんごーにゃん": [
+   {
+    "place": "東京タワー",
+    "date": "2026-09-15",
+    "url": "https://x.com/mezasalt/status/2099865375995498744"
+   },
+   {
+    "place": "宮崎空港",
+    "date": "2025-11-24",
+    "url": "https://x.com/kiki_asahi/status/1992964181268553819"
+   }
+  ],
+  "じとっこにゃん": [
+   {
+    "place": "東京タワー",
+    "date": "2026-09-15",
+    "url": "https://x.com/mezasalt/status/2099865375995498744"
+   },
+   {
+    "place": "宮崎空港",
+    "date": "2025-11-24",
+    "url": "https://x.com/kiki_asahi/status/1992964181268553819"
+   }
+  ],
+  "はにわにゃん": [
+   {
+    "place": "福岡空港",
+    "date": "2026-05-08",
+    "url": "https://x.com/47norailway/status/2052897358170796253"
+   },
+   {
+    "place": "宮崎空港",
+    "date": "2025-11-28",
+    "url": "https://x.com/Uk0615/status/1994412202816852359"
    }
   ],
   "くろぶたにゃん": [
    {
-    "place": "鹿児島空港「ANA FESTA」",
+    "place": "鹿児島空港",
+    "date": "2025-11-24",
+    "url": "https://x.com/kiki_asahi/status/1992981874998972567"
+   },
+   {
+    "place": "鹿児島中央駅",
+    "date": "2025-11-24",
+    "url": "https://x.com/kiki_asahi/status/1992974871408640163"
+   }
+  ],
+  "しろくまにゃん": [
+   {
+    "place": "東京タワー",
+    "date": "2026-09-15",
+    "url": "https://x.com/mezasalt/status/2099865375995498744"
+   },
+   {
+    "place": "鹿児島空港",
     "date": "2025-11-24",
     "url": "https://x.com/kiki_asahi/status/1992981874998972567"
    },
@@ -359,17 +848,114 @@
     "url": "https://x.com/Uk0615/status/2081908957564842096"
    },
    {
-    "place": "石垣島鍾乳洞の売店",
+    "place": "石垣島鍾乳洞",
+    "date": "2026-07-28",
+    "url": "https://x.com/Uk0615/status/2081909819720757684"
+   }
+  ],
+  "おきなわじんべえにゃん": [
+   {
+    "place": "石垣島鍾乳洞",
     "date": "2026-07-28",
     "url": "https://x.com/Uk0615/status/2081909819720757684"
    }
   ],
   "桔梗信玄餅にゃん": [
    {
-    "place": "桔梗屋東治郎 和戸店・セレオ甲府店",
-    "date": "2026-08-12",
+    "place": "桔梗屋東治郎 和戸店・桔梗屋東治郎 セレオ甲府店",
+    "date": "2026-08-23",
     "note": "店員さんが「今ある分で一旦欠品になる」と話していたとの投稿",
     "url": "https://x.com/fried_oysters/status/2091537641179402296"
+   },
+   {
+    "place": "桔梗屋東治郎 大月店・双葉 サービスエリア (下り)",
+    "date": "2026-02-15",
+    "url": "https://x.com/47norailway/status/2022864618964840688"
+   },
+   {
+    "place": "桔梗屋東治郎 大月店・桔梗屋東治郎 セレオ甲府店",
+    "date": "2026-01-01",
+    "url": "https://x.com/mKuCOHbZJZODx5g/status/2006572023154356261"
+   }
+  ],
+  "のぶながにゃん": [
+   {
+    "place": "なごみゃエスカ店",
+    "date": "2026-10-31",
+    "url": "https://x.com/fried_oysters/status/2116542963811823950"
+   },
+   {
+    "place": "岡崎 サービスエリア",
+    "date": "2026-02-22",
+    "url": "https://x.com/Uk0615/status/2025495904988561884"
+   },
+   {
+    "place": "桔梗屋東治郎 大月店・桔梗屋東治郎 セレオ甲府店",
+    "date": "2026-01-01",
+    "url": "https://x.com/mKuCOHbZJZODx5g/status/2006572023154356261"
+   }
+  ],
+  "さつまいもにゃん": [
+   {
+    "place": "横川 サービスエリア (下り)",
+    "date": "2026-11-09",
+    "url": "https://x.com/_CLOVER_LOVE_/status/2119918673012068480"
+   },
+   {
+    "place": "蓮田 サービスエリア (上り)",
+    "date": "2026-09-06",
+    "url": "https://x.com/Ca_L_Walk/status/2096608633354326410"
+   },
+   {
+    "place": "道の駅 甲斐大和",
+    "date": "2026-08-23",
+    "url": "https://x.com/fried_oysters/status/2091528525962768541"
+   }
+  ],
+  "おんせんにゃん": [
+   {
+    "place": "横川 サービスエリア (下り)",
+    "date": "2026-11-09",
+    "url": "https://x.com/_CLOVER_LOVE_/status/2119918673012068480"
+   },
+   {
+    "place": "鬼怒川ロイヤルホテル",
+    "date": "2026-10-31",
+    "url": "https://x.com/TAAR189073/status/2116677351253872958"
+   },
+   {
+    "place": "Grand Mercure Nasu",
+    "date": "2026-09-16",
+    "url": "https://x.com/shion0264/status/2100161382671081948"
+   }
+  ],
+  "ふじにゃん": [
+   {
+    "place": "道の駅 甲斐大和",
+    "date": "2026-08-23",
+    "url": "https://x.com/fried_oysters/status/2091528525962768541"
+   },
+   {
+    "place": "忍野八海",
+    "date": "2026-06-23",
+    "url": "https://x.com/sen_kami15ki/status/2069425346651488387"
+   }
+  ],
+  "べにふじにゃん": [
+   {
+    "place": "道の駅 甲斐大和",
+    "date": "2026-08-23",
+    "url": "https://x.com/fried_oysters/status/2091528525962768541"
+   },
+   {
+    "place": "里の駅いちのみや",
+    "date": "2026-08-23",
+    "url": "https://x.com/fried_oysters/status/2091538790057914815"
+   },
+   {
+    "place": "みはらし亭",
+    "date": "2026-06-30",
+    "url": "https://x.com/_CLOVER_LOVE_/status/2071800698656993585"
    }
   ]
  }
