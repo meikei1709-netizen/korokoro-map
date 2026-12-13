@@ -6,7 +6,7 @@
 
 ・投稿の本文はリポジトリに保存しません（判定結果＝にゃんこのIDと日付だけをキャッシュします）
 ・一度読んだ投稿はキャッシュ（sightings_cache.json）を使うので、毎日読むのは新しい投稿だけです
-・手で書いたメモ（note）は、同じ投稿が残っているあいだは引き継ぎます
+・手で確かめた目撃情報は sightings_manual.json に書いておくと、毎回まぜて載せます（このファイルは自動では書き換えません）
 ・取得に失敗したときは sightings.json を書き換えずに終了します
 
 使い方: python update_sightings.py [--out sightings.json] [--cache sightings_cache.json]
@@ -22,7 +22,7 @@ JST = datetime.timezone(datetime.timedelta(hours=9))
 PER_CAT = 3            # 1種あたり載せる件数
 MAX_AGE_DAYS = 400     # これより古い目撃情報は載せない
 MAX_FETCH = 400        # 1回に読む新しい投稿の上限
-CACHE_VERSION = 2      # 名前の判定方法を変えたら上げる（キャッシュを作り直す）
+CACHE_VERSION = 3      # 名前の判定方法を変えたら上げる（キャッシュを作り直す）
 
 # 名前だけでは拾いにくいにゃんこの別名
 ALIASES = {
@@ -108,7 +108,7 @@ def match_cats(text, pats):
                 break
             after = t[i + len(p):]
             # 前が漢字なら、別のにゃんこの名前の一部（例：信州りんごにゃん）とみなして数えない
-            if i > 0 and re.match(r"[\u4e00-\u9fff]", t[i - 1]):
+            if i > 0 and not re.match(r"[\u4e00-\u9fff]", p) and re.match(r"[\u4e00-\u9fff]", t[i - 1]):
                 start = i + 1
                 continue
             # 否定の言葉を探すのは、次のにゃんこ名や区切りの手前まで
@@ -161,6 +161,7 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--out", default="sightings.json")
     ap.add_argument("--cache", default="sightings_cache.json")
+    ap.add_argument("--manual", default="sightings_manual.json")
     a = ap.parse_args()
 
     cats = load_cats()
@@ -214,19 +215,35 @@ def main():
 
     today = datetime.datetime.now(JST).date()
     limit = (today - datetime.timedelta(days=MAX_AGE_DAYS)).isoformat()
-    items = {}
-    for url, shop, date, cs in sorted(posts, key=lambda p: p[2], reverse=True):
+    # 手で確かめた目撃情報（古くても載せる）
+    try:
+        manual = json.load(open(a.manual, encoding="utf-8")).get("items", {})
+    except Exception:
+        manual = {}
+    cand = {}
+    for cid, v in manual.items():
+        for e in v:
+            if isinstance(e, dict) and e.get("place") and cid in ids:
+                cand.setdefault(cid, []).append(dict(e))
+    for url, shop, date, cs in posts:
         if date < limit:
             continue
         for cid in cs:
-            lst = items.setdefault(cid, [])
-            if len(lst) >= PER_CAT or any(e["place"] == shop for e in lst):
+            lst = cand.setdefault(cid, [])
+            if any(e.get("url") == url for e in lst):
                 continue
             e = {"place": shop, "date": date}
             if notes.get((cid, url)):
                 e["note"] = notes[(cid, url)]
             e["url"] = url
             lst.append(e)
+    items = {}
+    for cid, lst in cand.items():
+        out_l = []
+        for e in sorted(lst, key=lambda e: e.get("date") or "", reverse=True):
+            if len(out_l) < PER_CAT and not any(o["place"] == e["place"] for o in out_l):
+                out_l.append(e)
+        items[cid] = out_l
     # 並びを公式の順に
     items = {c["id"]: items[c["id"]] for c in cats if c["id"] in items}
 
