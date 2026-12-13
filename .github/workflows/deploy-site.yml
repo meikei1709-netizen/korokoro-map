@@ -45,6 +45,21 @@ jobs:
           else
             echo "変更なし"
           fi
+      - name: 目撃情報を更新する（ご当地ころころにゃんこマップのXの投稿から）
+        # 取れなかったときは、いまの目撃情報のまま公開します
+        continue-on-error: true
+        run: python update_sightings.py
+      - name: 目撃情報に変更があればコミット
+        run: |
+          if [ -n "$(git status --porcelain sightings.json sightings_cache.json)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add sightings.json sightings_cache.json
+            git commit -m "Update sightings"
+            git push
+          else
+            echo "目撃情報の変更なし"
+          fi
       - name: 公開するファイルだけをまとめる
         run: |
           mkdir _site
