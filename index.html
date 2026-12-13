@@ -83,6 +83,10 @@ body.ro .mini[data-a=edit],body.ro #btnAllOn,body.ro #btnAllOff,body.ro .importL
  #map{height:auto;min-height:0;border-radius:12px;overflow:hidden;box-shadow:0 1px 5px #bbb}
  #side{min-height:0;overflow-y:auto;padding:0 6px 0 0}
 }
+.sight{margin-top:5px;padding:5px 7px;background:#fff6d6;border:1px solid #f1d98a;border-radius:8px;font-size:11px;color:#5e4a00;line-height:1.55;text-align:left}
+.sight b{color:#7a5b00}.sight a{color:#2a6fdb}.sight .sd{color:#8a7a40}
+.sight div+div{margin-top:3px;padding-top:3px;border-top:1px dashed #ecd78f}
+.pop .sight{max-width:240px;margin:6px auto 0}
 #qrBox{display:flex;justify-content:center;margin:6px 0}#qrBox svg{width:180px;height:180px;background:#fff;padding:6px;border-radius:8px}
 </style></head>
 <body>
@@ -204,6 +208,7 @@ function faceSVG(color){return `<svg viewBox="0 0 64 64" xmlns="http://www.w3.or
 function faceHTML(c){return photos[c.id]?`<img src="${photos[c.id]}" alt="">`:faceSVG(REGION_COLORS[c.region]||"#a9b4c2");}
 
 /* ---------- 状態 ---------- */
+let SIGHT={updated:null,items:{}};
 let DATA=null,cats=[],catById={},REGIONS=[],offs={};
 const state={q:"",f:"all",region:""};
 let map=null,cluster=null;const markerById={};
@@ -212,6 +217,25 @@ const hasMap=typeof L!=="undefined";
 async function loadCats(){
   try{const r=await fetch("cats.json",{cache:"no-cache"});if(r.ok){const j=await r.json();if(j&&Array.isArray(j.cats)&&j.cats.length)return j;}}catch(e){}
   return EMBEDDED;
+}
+
+/* 目撃情報（sightings.json）。無い・壊れているときは何も表示しない */
+async function loadSightings(){
+  try{const r=await fetch("sightings.json",{cache:"no-cache"});if(!r.ok)return;const j=await r.json();
+    if(!j||typeof j.items!=="object"||Array.isArray(j.items))return;
+    const items={};
+    Object.keys(j.items).forEach(id=>{const a=j.items[id];if(!Array.isArray(a))return;
+      const v=a.filter(x=>x&&typeof x==="object"&&typeof x.place==="string"&&x.place).slice(0,5).map(x=>({
+        place:x.place.slice(0,120),date:typeof x.date==="string"?x.date.slice(0,10):"",note:typeof x.note==="string"?x.note.slice(0,200):"",url:safeUrl(typeof x.url==="string"?x.url:"")}));
+      if(v.length)items[id]=v;});
+    SIGHT={updated:typeof j.updated==="string"?j.updated.slice(0,10):null,items};
+  }catch(e){}
+}
+function sightText(id){return (SIGHT.items[id]||[]).map(x=>x.place+" "+x.note).join(" ");}
+/* 未所有のにゃんこだけに出す。「持っている」にすると消える */
+function sightHTML(c){
+  if(isOwned(c.id))return "";const a=SIGHT.items[c.id];if(!a||!a.length)return "";
+  return `<div class="sight"><b>👀 目撃情報</b>${a.map(x=>`<div>📍${esc(x.place)}${x.date?` <span class="sd">（${esc(x.date)}確認）</span>`:""}${x.note?`<br>${esc(x.note)}`:""}${x.url?` <a href="${esc(x.url)}" target="_blank" rel="noopener">出典</a>`:""}</div>`).join("")}</div>`;
 }
 
 /* 同じ座標のにゃんこは、ピクセル単位で円形にずらして重ならないようにする */
@@ -231,7 +255,7 @@ function clusterIcon(cl){const ms=cl.getAllChildMarkers(),n=ms.length,o=ms.filte
 let popupAt=0;
 function popToggle(i){if(Date.now()-popupAt<500)return;toggleOwned(i);}
 function popup(c){const r=rec[c.id]||{},o=!!r.owned;
-  return `<div class="pop"><div class="popimg ${o?"owned":""}">${faceHTML(c)}</div><b>${esc(c.name)}</b>${isNew(c)?'<span class="new">NEW</span>':""}<br><span class="pa">${esc(c.area)}${c.approx?"（位置は目安）":""}</span><br><span class="pst ${o?"on":""}">${o?"✓ 所有済み":"未所有"}</span>${r.place?`<div class="pa">📍${esc(r.place)}</div>`:""}<div class="pbtns"><button class="popup-btn ${o?"off":""}" onclick="popToggle(${c.idx})">${o?"所有を取り消す":"持っている（登録する）"}</button><button class="popup-btn sec" onclick="openEdit(${c.idx})">写真・メモ</button></div></div>`;}
+  return `<div class="pop"><div class="popimg ${o?"owned":""}">${faceHTML(c)}</div><b>${esc(c.name)}</b>${isNew(c)?'<span class="new">NEW</span>':""}<br><span class="pa">${esc(c.area)}${c.approx?"（位置は目安）":""}</span><br><span class="pst ${o?"on":""}">${o?"✓ 所有済み":"未所有"}</span>${r.place?`<div class="pa">📍${esc(r.place)}</div>`:""}${sightHTML(c)}<div class="pbtns"><button class="popup-btn ${o?"off":""}" onclick="popToggle(${c.idx})">${o?"所有を取り消す":"持っている（登録する）"}</button><button class="popup-btn sec" onclick="openEdit(${c.idx})">写真・メモ</button></div></div>`;}
 function initMap(){
   if(!hasMap){$("map").innerHTML='<div class="mapfail">地図ライブラリ（Leaflet）を読み込めませんでした。インターネット接続を確認して再読み込みしてください。下の一覧は使えます。</div>';return;}
   map=L.map("map",{zoomSnap:0.5,minZoom:4}).setView([35.7,137.8],5.5);
@@ -268,12 +292,12 @@ function match(c){
   if(state.f==="todo"&&r.owned)return false;
   if(state.f==="new"&&!isNew(c))return false;
   const q=state.q;if(!q)return true;
-  return (c.name+" "+c.area+" "+c.region+" "+(r.place||"")+" "+(r.note||"")).toLowerCase().includes(q);
+  return (c.name+" "+c.area+" "+c.region+" "+(r.place||"")+" "+(r.note||"")+" "+(isOwned(c.id)?"":sightText(c.id))).toLowerCase().includes(q);
 }
 function itemEl(c){
   const o=isOwned(c.id),r=rec[c.id]||{},d=document.createElement("div");d.className="item"+(o?" owned":"");
-  d.innerHTML=`<div class="ico ${o?"owned":""}">${faceHTML(c)}</div><div class="nm"><b>${esc(c.name)}</b>${isNew(c)?'<span class="new">NEW</span>':""}<div class="area">${esc(c.area)}${c.approx?"（位置は目安）":""}</div>${r.place?`<div class="area">📍${esc(r.place)}</div>`:""}</div><div class="acts"><span class="st">${o?"所有済み":"未所有"}</span><button class="mini" data-a="map">地図</button><button class="mini" data-a="edit">編集</button></div>`;
-  d.onclick=e=>{const b=e.target.closest("button");if(b){e.stopPropagation();if(b.dataset.a==="map")showOnMap(c.idx);else openEdit(c.idx);return;}toggleOwned(c.idx);};
+  d.innerHTML=`<div class="ico ${o?"owned":""}">${faceHTML(c)}</div><div class="nm"><b>${esc(c.name)}</b>${isNew(c)?'<span class="new">NEW</span>':""}<div class="area">${esc(c.area)}${c.approx?"（位置は目安）":""}</div>${r.place?`<div class="area">📍${esc(r.place)}</div>`:""}${sightHTML(c)}</div><div class="acts"><span class="st">${o?"所有済み":"未所有"}</span><button class="mini" data-a="map">地図</button><button class="mini" data-a="edit">編集</button></div>`;
+  d.onclick=e=>{if(e.target.closest("a")){e.stopPropagation();return;}const b=e.target.closest("button");if(b){e.stopPropagation();if(b.dataset.a==="map")showOnMap(c.idx);else openEdit(c.idx);return;}toggleOwned(c.idx);};
   return d;
 }
 function renderList(){
@@ -508,9 +532,9 @@ function start(data){
   cats.forEach(c=>{catById[c.id]=c;});
   REGIONS=[...new Set(cats.map(c=>c.region))];
   REGIONS.forEach(r=>{const o=document.createElement("option");o.value=r;o.textContent=r;$("region").appendChild(o);});
-  $("meta").textContent=`公式ページ掲載 ${cats.length}種　／　データ更新日 ${data.updated||"不明"}`;
+  $("meta").textContent=`公式ページ掲載 ${cats.length}種　／　データ更新日 ${data.updated||"不明"}`+(Object.keys(SIGHT.items).length?`　／　目撃情報 ${Object.keys(SIGHT.items).length}種（${SIGHT.updated||"更新日不明"}）`:"");
   computeOffsets();bindUI();bindSync();initMap();render();
   if(SYNC)syncNow();
 }
-loadCats().then(start);
+Promise.all([loadCats(),loadSightings()]).then(a=>start(a[0]));
 </script></body></html>
