@@ -49,6 +49,7 @@ jobs:
         run: |
           mkdir _site
           cp index.html cats.json _site/
+          if [ -f sightings.json ]; then cp sightings.json _site/; fi
       - uses: actions/configure-pages@v4
       - uses: actions/upload-pages-artifact@v3
         with:
