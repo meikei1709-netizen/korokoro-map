@@ -22,11 +22,20 @@ JST = datetime.timezone(datetime.timedelta(hours=9))
 PER_CAT = 3            # 1種あたり載せる件数
 MAX_AGE_DAYS = 400     # これより古い目撃情報は載せない
 MAX_FETCH = 400        # 1回に読む新しい投稿の上限
+CACHE_VERSION = 2      # 名前の判定方法を変えたら上げる（キャッシュを作り直す）
 
 # 名前だけでは拾いにくいにゃんこの別名
 ALIASES = {
     "しんせんぐみにゃん 五稜郭Ver.": ["五稜郭"],
     "伊達政宗にゃん": ["政宗", "伊達"],
+    "しんしゅうりんごにゃん": ["信州りんご", "信州リンゴ"],
+    "しずおかいちごにゃん": ["静岡いちご", "静岡イチゴ"],
+    "しずおかみかんにゃん": ["静岡みかん", "静岡ミカン"],
+    "わかやまみかんにゃん": ["和歌山みかん", "和歌山ミカン"],
+    "ひろしまかきにゃん": ["広島かき", "広島カキ", "広島牡蠣"],
+    "ひろしましかにゃん": ["広島しか", "広島シカ", "広島鹿"],
+    "ふくしまももにゃん": ["福島もも", "福島モモ", "福島桃"],
+    "さんりくかきにゃん": ["三陸かき", "三陸カキ", "三陸牡蠣"],
     "あきたいぬにゃん": ["秋田犬"],
     "桔梗信玄餅にゃん": ["信玄餅"],
     "こうべぎゅうにゃん": ["神戸牛"],
@@ -98,6 +107,10 @@ def match_cats(text, pats):
             if i < 0:
                 break
             after = t[i + len(p):]
+            # 前が漢字なら、別のにゃんこの名前の一部（例：信州りんごにゃん）とみなして数えない
+            if i > 0 and re.match(r"[\u4e00-\u9fff]", t[i - 1]):
+                start = i + 1
+                continue
             # 否定の言葉を探すのは、次のにゃんこ名や区切りの手前まで
             after = re.split(r"にゃん|\0|[、,・#。!！?？\n]", after, maxsplit=1)[0]
             if after.startswith("しか"):  # 「〜にゃんしかなかった」は、あったという意味
@@ -160,7 +173,8 @@ def main():
     print("売り場:", len(shops))
 
     try:
-        cache = json.load(open(a.cache, encoding="utf-8"))
+        c = json.load(open(a.cache, encoding="utf-8"))
+        cache = c["posts"] if c.get("version") == CACHE_VERSION else {}
     except Exception:
         cache = {}
 
@@ -216,7 +230,7 @@ def main():
     # 並びを公式の順に
     items = {c["id"]: items[c["id"]] for c in cats if c["id"] in items}
 
-    json.dump(cache, open(a.cache, "w", encoding="utf-8"), ensure_ascii=False, indent=0, sort_keys=True)
+    json.dump({"version": CACHE_VERSION, "posts": cache}, open(a.cache, "w", encoding="utf-8"), ensure_ascii=False, indent=0, sort_keys=True)
     if items == old.get("items"):
         print("目撃情報に変更はありません")
         return
