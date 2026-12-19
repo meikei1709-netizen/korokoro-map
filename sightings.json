@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-13",
+ "updated": "2026-12-19",
  "source": "https://www.gotouchi-nyanko-map.jp/ に集まったXの投稿（毎日自動更新）",
  "items": {
   "かににゃん": [
@@ -85,6 +85,11 @@
   ],
   "伊達政宗にゃん": [
    {
+    "place": "仙台駅",
+    "date": "2026-12-10",
+    "url": "https://x.com/W_Ohagi/status/2131080510491517271"
+   },
+   {
     "place": "長者原SA（上り）",
     "date": "2026-09-13",
     "url": "https://x.com/cb400sf_ym/status/2099026476385604058"
@@ -97,14 +102,14 @@
   ],
   "ずんだもちにゃん": [
    {
+    "place": "仙台駅",
+    "date": "2026-12-10",
+    "url": "https://x.com/W_Ohagi/status/2131080510491517271"
+   },
+   {
     "place": "青葉城下 銘店館",
     "date": "2026-10-31",
     "url": "https://x.com/fried_oysters/status/2116545645846929533"
-   },
-   {
-    "place": "仙台駅",
-    "date": "2026-04-29",
-    "url": "https://x.com/fried_oysters/status/2049434212336628138"
    }
   ],
   "あきたいぬにゃん": [
@@ -124,6 +129,11 @@
    }
   ],
   "ふくしまももにゃん": [
+   {
+    "place": "仙台駅",
+    "date": "2026-12-10",
+    "url": "https://x.com/W_Ohagi/status/2131080510491517271"
+   },
    {
     "place": "蓮田 サービスエリア (上り)",
     "date": "2026-09-06",
@@ -155,8 +165,8 @@
   "さんりくかきにゃん": [
    {
     "place": "仙台駅",
-    "date": "2026-11-14",
-    "url": "https://x.com/kantaknonta/status/2121600655756570704"
+    "date": "2026-12-10",
+    "url": "https://x.com/W_Ohagi/status/2131080510491517271"
    },
    {
     "place": "おみやげ処 松島海岸",
