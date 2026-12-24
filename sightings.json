@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-19",
+ "updated": "2026-12-24",
  "source": "https://www.gotouchi-nyanko-map.jp/ に集まったXの投稿（毎日自動更新）",
  "items": {
   "かににゃん": [
@@ -969,6 +969,11 @@
    }
   ],
   "おきなわじんべえにゃん": [
+   {
+    "place": "おきなわ屋 本店",
+    "date": "2026-12-13",
+    "url": "https://x.com/Ca_L_Walk/status/2131997793539776710"
+   },
    {
     "place": "石垣島鍾乳洞",
     "date": "2026-07-28",
