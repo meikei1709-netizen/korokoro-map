@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-24",
+ "updated": "2026-12-30",
  "source": "https://www.gotouchi-nyanko-map.jp/ に集まったXの投稿（毎日自動更新）",
  "items": {
   "かににゃん": [
@@ -896,11 +896,6 @@
     "place": "東京タワー",
     "date": "2026-09-15",
     "url": "https://x.com/mezasalt/status/2099865375995498744"
-   },
-   {
-    "place": "宮崎空港",
-    "date": "2025-11-24",
-    "url": "https://x.com/kiki_asahi/status/1992964181268553819"
    }
   ],
   "じとっこにゃん": [
@@ -908,11 +903,6 @@
     "place": "東京タワー",
     "date": "2026-09-15",
     "url": "https://x.com/mezasalt/status/2099865375995498744"
-   },
-   {
-    "place": "宮崎空港",
-    "date": "2025-11-24",
-    "url": "https://x.com/kiki_asahi/status/1992964181268553819"
    }
   ],
   "はにわにゃん": [
@@ -944,16 +934,6 @@
     "place": "東京タワー",
     "date": "2026-09-15",
     "url": "https://x.com/mezasalt/status/2099865375995498744"
-   },
-   {
-    "place": "鹿児島空港",
-    "date": "2025-11-24",
-    "url": "https://x.com/kiki_asahi/status/1992981874998972567"
-   },
-   {
-    "place": "鹿児島中央駅",
-    "date": "2025-11-24",
-    "url": "https://x.com/kiki_asahi/status/1992974871408640163"
    }
   ],
   "いりおもてやまねこにゃん": [
